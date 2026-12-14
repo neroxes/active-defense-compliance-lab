@@ -14,7 +14,7 @@
 | **Failed Checks** | 348 | 129 | **-219 failed (-62.9%)** |
 | **Not Applicable** | 9 | 8 | -1 |
 
-> **Full Executive Report:** [Download Windows11_CIS_Security_Audit_Hardening_Report.docx](./report/Windows11_CIS_Security_Audit_Hardening_Report.docx)
+> **Full Executive Report:** [Download Windows11_CIS_Security_Audit_Hardening_Report.pdf](./report/Windows11_CIS_Security_Audit_Hardening_Report.pdf)
 
 ## 1. Pre-Hardening Baseline Audit
 Manual inspection via Local Group Policy Editor confirmed weak stand-alone defaults (`0 passwords remembered`, `0 characters` minimum length, complexity `Disabled`), and the baseline Wazuh SCA scan recorded **26%** compliance.
